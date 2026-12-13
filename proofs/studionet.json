@@ -1,0 +1,360 @@
+{
+  "network": "studionet",
+  "revision": "258d8e0b05b953dccb9e54c7e3741af716670819",
+  "source_sha256": "a5427853f83e1ad5efa27042f2d5a2d3f2ffb9441da4c087646253b57d9c355e",
+  "transactions": [
+    {
+      "label": "deploy",
+      "sender": "0x56a18c3C9C50e0E9F0535B50Ed2e906af6C020E8",
+      "test_fee_deposit_wei": "25000000000002588",
+      "evm_hash": "0x9bcc6e9cdb94a2fb9ebe511f5cdf688f8a3e3f3d4737d55ace4d788d0aad6de7",
+      "hash": "0x9bcc6e9cdb94a2fb9ebe511f5cdf688f8a3e3f3d4737d55ace4d788d0aad6de7",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "agree": 3,
+      "votes": 5
+    },
+    {
+      "label": "publish",
+      "sender": "0xf672318D1d680a05D4d4175610D29d4196f48798",
+      "test_fee_deposit_wei": "150000000000002588",
+      "evm_hash": "0xa6196e8bf73e92779be10619ac453d28e730ed51c5e58919e36ecbfa5f211384",
+      "hash": "0xa6196e8bf73e92779be10619ac453d28e730ed51c5e58919e36ecbfa5f211384",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "agree": 4,
+      "votes": 5,
+      "record": {
+        "columns": [
+          "Dept",
+          "Gender",
+          "Admit",
+          "Freq"
+        ],
+        "crude_gap": {
+          "denominator": "4937985",
+          "numerator": "-699443"
+        },
+        "flip": {
+          "gap": {
+            "denominator": "5834277327284484162084000",
+            "numerator": "-257068074667580714737"
+          },
+          "moves": 799,
+          "status": "flips",
+          "weights": [
+            134,
+            585,
+            918,
+            792,
+            1383,
+            714
+          ]
+        },
+        "labels": [
+          "Female",
+          "Male",
+          "Admitted",
+          "Rejected"
+        ],
+        "standardized_gap": {
+          "denominator": "1944759109094828054028000",
+          "numerator": "82918300848375386758601"
+        },
+        "table": [
+          {
+            "counts": [
+              89,
+              19,
+              512,
+              313
+            ],
+            "stratum": "A"
+          },
+          {
+            "counts": [
+              17,
+              8,
+              353,
+              207
+            ],
+            "stratum": "B"
+          },
+          {
+            "counts": [
+              202,
+              391,
+              120,
+              205
+            ],
+            "stratum": "C"
+          },
+          {
+            "counts": [
+              131,
+              244,
+              138,
+              279
+            ],
+            "stratum": "D"
+          },
+          {
+            "counts": [
+              94,
+              299,
+              53,
+              138
+            ],
+            "stratum": "E"
+          },
+          {
+            "counts": [
+              24,
+              317,
+              22,
+              351
+            ],
+            "stratum": "F"
+          }
+        ],
+        "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/cc03c29690889dbe83089f5206e2422db8c3f71f/csv/datasets/UCBAdmissions.csv",
+        "weights": [
+          933,
+          585,
+          918,
+          792,
+          584,
+          714
+        ]
+      }
+    }
+  ],
+  "contract": "0xCE6269345d45769692b5Ae09A377770809663374",
+  "readback": {
+    "audit": {
+      "columns": [
+        "Dept",
+        "Gender",
+        "Admit",
+        "Freq"
+      ],
+      "crude_gap": {
+        "denominator": "4937985",
+        "numerator": "-699443"
+      },
+      "flip": {
+        "gap": {
+          "denominator": "5834277327284484162084000",
+          "numerator": "-257068074667580714737"
+        },
+        "moves": 799,
+        "status": "flips",
+        "weights": [
+          134,
+          585,
+          918,
+          792,
+          1383,
+          714
+        ]
+      },
+      "labels": [
+        "Female",
+        "Male",
+        "Admitted",
+        "Rejected"
+      ],
+      "standardized_gap": {
+        "denominator": "1944759109094828054028000",
+        "numerator": "82918300848375386758601"
+      },
+      "table": [
+        {
+          "counts": [
+            89,
+            19,
+            512,
+            313
+          ],
+          "stratum": "A"
+        },
+        {
+          "counts": [
+            17,
+            8,
+            353,
+            207
+          ],
+          "stratum": "B"
+        },
+        {
+          "counts": [
+            202,
+            391,
+            120,
+            205
+          ],
+          "stratum": "C"
+        },
+        {
+          "counts": [
+            131,
+            244,
+            138,
+            279
+          ],
+          "stratum": "D"
+        },
+        {
+          "counts": [
+            94,
+            299,
+            53,
+            138
+          ],
+          "stratum": "E"
+        },
+        {
+          "counts": [
+            24,
+            317,
+            22,
+            351
+          ],
+          "stratum": "F"
+        }
+      ],
+      "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/cc03c29690889dbe83089f5206e2422db8c3f71f/csv/datasets/UCBAdmissions.csv",
+      "weights": [
+        933,
+        585,
+        918,
+        792,
+        584,
+        714
+      ]
+    },
+    "projections": [
+      {
+        "weights": [
+          933,
+          585,
+          918,
+          792,
+          584,
+          714
+        ],
+        "result": {
+          "flip": {
+            "gap": {
+              "denominator": "5834277327284484162084000",
+              "numerator": "-257068074667580714737"
+            },
+            "moves": 799,
+            "status": "flips",
+            "weights": [
+              134,
+              585,
+              918,
+              792,
+              1383,
+              714
+            ]
+          },
+          "standardized_gap": {
+            "denominator": "1944759109094828054028000",
+            "numerator": "82918300848375386758601"
+          },
+          "weights": [
+            933,
+            585,
+            918,
+            792,
+            584,
+            714
+          ]
+        }
+      },
+      {
+        "weights": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "result": {
+          "flip": {
+            "gap": {
+              "denominator": "859372120678227156000",
+              "numerator": "-3688331097896391929"
+            },
+            "moves": 1,
+            "status": "flips",
+            "weights": [
+              0,
+              1,
+              1,
+              1,
+              2,
+              1
+            ]
+          },
+          "standardized_gap": {
+            "denominator": "7734349086104044404000",
+            "numerator": "278459551557973450099"
+          },
+          "weights": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      {
+        "weights": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "result": {
+          "flip": {
+            "gap": {
+              "denominator": "29700",
+              "numerator": "6043"
+            },
+            "moves": 1,
+            "status": "flips",
+            "weights": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "standardized_gap": {
+            "denominator": "38545",
+            "numerator": "-1102"
+          },
+          "weights": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    ]
+  }
+}

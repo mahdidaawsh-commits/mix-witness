@@ -6,6 +6,8 @@
 
 [Contract](contracts/mix_witness.py) · [Tests](tests/direct) · [Submission](SUBMISSION.md)
 
+[StudioNet contract](https://explorer-studio.genlayer.com/address/0xCE6269345d45769692b5Ae09A377770809663374) · [Finalized proof](proofs/studionet.json) · [Hosted verification](https://github.com/mahdidaawsh-commits/mix-witness/actions/runs/49101823660)
+
 MixWitness audits a public contingency table with two groups, two outcomes and up to twelve strata. It reports the crude rate gap, the gap at a common population mix, and a minimum-weight sign reversal. Analysts can reuse the verified table to compare different mixes and see how sensitive the result is to the weighting assumption.
 
 ```mermaid
@@ -45,6 +47,11 @@ The demo uses the R `UCBAdmissions` table for six Berkeley departments in 1973. 
 
 The minimum witness moves weight from department A to department E. These are changes to the analytical weights applied to fixed historical rates.
 
+| Finalized StudioNet transaction | Agree votes |
+| --- | ---: |
+| [Deploy](https://explorer-studio.genlayer.com/tx/0x9bcc6e9cdb94a2fb9ebe511f5cdf688f8a3e3f3d4737d55ace4d788d0aad6de7) | 3/5 |
+| [Publish Berkeley audit](https://explorer-studio.genlayer.com/tx/0xa6196e8bf73e92779be10619ac453d28e730ed51c5e58919e36ecbfa5f211384) | 4/5 |
+
 ## Reproduce
 
 ```sh
@@ -54,4 +61,7 @@ genvm-lint check contracts/mix_witness.py
 python -m pytest tests/direct -q
 npm ci
 npm run preflight
+npm run verify
 ```
+
+`npm run verify` independently checks the CSV, deployed source, finalized receipts, exact rate gaps, the minimum witness and three live reweighting queries. [GenVM lint and six tests](https://github.com/mahdidaawsh-commits/mix-witness/actions/runs/49101626927)
